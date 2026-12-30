@@ -209,11 +209,13 @@ That is, the normal closure is a minimal extension $L' \geq L$ such that $L' \ge
 
 \begin{proof} This follows from characterization (iii): If $f \in K[x]$ is irreducible and has a root $\alpha \in L_1 \cap L_2$, then $f$ decomposes to linear factors in $L_i[x]$ for $i=1,2$. By uniqueness of factorizations, this means that the roots of $f$ are in $(L_1 \cap L_2)[x]$. \end{proof}
 
+The following proposition shows uniqueness of normal closures in a stronger sense, as the above result assumed $L_1$ and $L_2$ were both inside the same algebraic closure.
+
 \begin{prop} A normal closure of an algebraic extension $L \geq K$ is unique upto a $K$-automorphism.
 
 \end{prop}
 
-\begin{proof} By the previous construction, we have one such normal closure given by $L[\mathcal{R}]$ where $$\mathcal{R} = \{ r \in \overline{L} ~|~ f(r) = 0 \text{ for some } f \in \mathcal{F} \}$$ where $\mathcal{F} \subset K[x]$ is the set of all irreducible polynomials such that each element of $L$ is the root of some $f \in \mathcal{F}$. We now let $L' \geq L$ be another field such that $L' \geq K$ is the normal closure of $L \geq K$. We now construct an isomorphism $L[\mathcal{R}] \to L'$ which fixes $L$. We extend the inclusion $L \to \overline{L'}$ to an $L$-homomorphism $\sigma:L[\mathcal{R}] \to \overline{L'}$. Note that $L'' = \sigma(L[\mathcal{R}]) = L[\sigma(\mathcal{R})]$ contains $L$ and is the splitting field of $\mathcal{F}$ in $\overline{L'}$ over $K$. Thus $L'$ and $L''$ are subfields of $\overline{L}$ that are normal extensions of $K$ and both contain $L$. Moreover, $L''$ is also a normal closure of $L \geq K$ as it follows the construction given in Proposition~\ref{prop: normal closure existence} (i.e., it is a splitting field of minimal polynomials over $K[x]$ of elements in $L$). By the previous proposition, it follows that $L' = L''$, thus $\sigma$ is an isomorphism. \end{proof}
+\begin{proof} Suppose that $L_1 \geq K$ and $L_2 \geq K$ are two normal closures of $L \geq K$, thus $L \leq L_1$ and $L \leq L_2$ and we let $\overline{L_1}$ and $\overline{L_2}$ be the algebraic closures of $L_1$ and $L_2$. If $\overline{L_1} = \overline{L_2}$ then the result follows from the previous proposition since then $L_1 \cap L_2 $ is a normal extension that is a subset of $L_1$ and $L_2$ and thus $L_1= L_1 \cap L_2 = L_2$. The goal is to reduce to this case. We have an isomorphism $\sigma:\overline{L_2} \to \overline{L_1}$ that fixes $L$ (and thus $K$). Observe that for $K \subset M \subset \overline{L_2}$, we have that $K \leq M$ is normal if and only if $K \leq \sigma(M)$ is normal (this is because if $M$ is the splitting field of $\mathcal{F} \subset K[x]$ then $\sigma(M)$ is also a splitting field of $\mathcal{F}$). This means that $\sigma(L_2) \subset \overline{L_1}$ is a normal closure of $K \leq L$, thus $L_1 = \sigma(L_2)$ by the special case where $\overline{L_1} = \overline{L_2}$. \end{proof}
 
 \section{Seperable extensions}
 
